@@ -1,9 +1,11 @@
 # Decision Memo: Kopi Senja Operational Exceptions
 
 **To:** Regional Operations Director, Kopi Senja
-**From:** Retail Ops Control Tower (DPR Komisi VIII analysis)
+**From:** Retail Ops Control Tower
 **Date:** July 2026
 **Re:** 3 recommended actions from 1,603 operational exceptions across 100 stores
+
+> **Correction, 25 December 2026.** The first version of this memo said that stepping in barely helps with `missing_photo_proof` and `late_confirmation`, and that these cases "need process fixes, not phone calls." That was wrong. The simulation gives both types a benefit of about 32 points. The low figures (+4.8pp and +7.4pp) came from only 42 and 27 matched pairs. Across 67 runs with different random seeds, both types averaged about 34 points. The affected passages below have been changed.
 
 ---
 
@@ -29,9 +31,9 @@ Three actions address 80% of risk for an estimated $3,750 cost and $46,500 in re
 ### 2. Focus on 47 watchlist stores (4 AM hours/week)
 
 **Problem:** 651 "watch" severity exceptions not yet breached but trending toward SLA violation.
-**Action:** Weekly 30-minute review with each of the 10 area managers covering their top 5 watch exceptions. Focus on `missing_photo_proof` and `late_confirmation` (highest volume, lowest intervention effect).
+**Action:** Weekly 30-minute review with each of the 10 area managers covering their top 5 watch exceptions. Keep following up on `missing_photo_proof` and `late_confirmation` cases.
 **Cost:** 4 AM hours/week across 10 area managers
-**Why focus here:** `missing_photo_proof` shows only +4.8pp effect from intervention -- near-zero. These need process fixes, not phone calls.
+**Why keep following up:** the measured effects for these two types (+4.8pp and +7.4pp) rest on too few pairs to justify dropping visits or calls. See the correction at the top.
 **Owner:** Ops Lead
 
 ### 3. North region assortment audit (2 weeks)
@@ -48,7 +50,7 @@ Three actions address 80% of risk for an estimated $3,750 cost and $46,500 in re
 
 **No per-rep performance review.** AM scorecard data exists but individual coaching is not the bottleneck. Systemic allocation and process gaps account for 70%+ of exceptions.
 
-**No region-wide intervention.** The verification module shows interventions work for 4 of 6 exception types but show near-zero effect for `missing_photo_proof` (+4.8pp) and `late_confirmation` (+7.4pp). Blanket interventions would waste resources on exceptions that don't respond.
+**No region-wide intervention.** The overall effect is clear, but the results for single exception types rest on as few as 18 matched pairs. That is too few to rank the types or rule any of them out.
 
 ---
 
@@ -57,7 +59,3 @@ Three actions address 80% of risk for an estimated $3,750 cost and $46,500 in re
 Findings are from a matched comparison of 347 exception pairs (intervention vs control). The data generator injects a known 30pp effect with structured noise (8% failed actions, 5% assignment errors, 10% null results for specific types). The verification module recovers 25.7pp -- within confidence bounds [18.5pp, 32.8pp], bias -4.4pp.
 
 **Results are from simulated data. The deliverable is the measurement methodology, not the finding.**
-
----
-
-*DPR Komisi VIII -- retail operations analysis*

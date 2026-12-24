@@ -12,10 +12,8 @@ closes the loop: detect -> rank -> assign -> act -> verify.
 
 ## Why this project
 
-Built by a data analyst who has briefed Indonesian parliament decision-makers
-(DPR RI, Komisi VIII) on social program outcomes. This project applies the same
-skill -- turning complex data into a brief a decision-maker can act on -- to
-retail operations. The deliverable is a decision memo, not just a dashboard.
+This project turns complex operational data into a brief a decision-maker can act
+on. The deliverable is a decision memo, not just a dashboard.
 
 ---
 
